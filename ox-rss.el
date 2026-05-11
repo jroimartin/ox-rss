@@ -7,7 +7,7 @@
 ;; Version: 0.0.1
 ;; Package-Requires: ((emacs "26.1") (org "9.3"))
 ;; Keywords: org, wp, blog, feed, rss
-;; Homepage: https://github.com/benedicthw/ox-rss.git
+;; Homepage: https://github.com/bhw-foss/ox-rss
 
 ;; This file is not part of GNU Emacs.
 
