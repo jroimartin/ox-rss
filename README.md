@@ -5,7 +5,7 @@ Copyright (C) 2013-2021 Free Software Foundation, Inc.
 Author: Bastien Guerry <bzg@gnu.org>
 Maintainer: Benedict Wang <foss@bhw.name>
 Keywords: org, wp, blog, feed, rss
-Homepage: https://github.com/benedicthw/ox-rss
+Homepage: https://github.com/bhw-foss/ox-rss
 
 This file is not part of GNU Emacs.
 
